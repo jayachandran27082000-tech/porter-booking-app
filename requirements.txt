@@ -1,0 +1,9 @@
+flask
+flask-wtf
+wtforms
+bcrypt
+flask-mail
+streamlit
+scikit-learn
+pandas
+numpy
